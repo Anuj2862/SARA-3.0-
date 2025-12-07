@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.vscode/
+*.log
+*.sqlite
+sara.db
+models/emotion_model.hdf5
+models/resnet50_emotion_model.h5
+sara-env/
+.nicegui/
+resnet50_emotion_model.h5
+emotion_model.hdf5

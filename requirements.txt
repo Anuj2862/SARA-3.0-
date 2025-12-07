@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+websockets
+opencv-python
+deepface
+tf-keras
+tensorflow
+groq
+numpy
+jinja2
+python-dotenv
